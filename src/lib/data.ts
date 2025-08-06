@@ -6,7 +6,7 @@ export const personalInfo = {
   linkedin: "https://linkedin.com/in/loremipsum",
   profilePicture: "https://avatars.githubusercontent.com/u/47460970?v=4",
   heroDescription:
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "👋 Hello! I’m Michael Awanah, Erasmus Mundus Double Masters Degree Scholar with specialisation in AI Ethics and Safety, Cognitive Science &Language Technologies.",
 };
 
 export const workExperience = [
