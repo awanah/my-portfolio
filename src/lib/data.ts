@@ -3,10 +3,10 @@ export const personalInfo = {
   location: "Germany",
   email: "michaelawanah1@gmail.com",
   github: "https://github.com/awanah",
-  linkedin: "https://linkedin.com/in/loremipsum",
+  linkedin: "https://www.linkedin.com/in/michael-awanah/",
   profilePicture: "https://avatars.githubusercontent.com/u/47460970?v=4",
   heroDescription:
-    "👋 Hello! I’m Michael Awanah, Erasmus Mundus Double Masters Degree Scholar with specialisation in AI Ethics and Safety, Cognitive Science &Language Technologies.",
+    "👋 Hello! I’m Michael Awanah, Erasmus Mundus Double Masters Degree Scholar with specialisation in AI Ethics and Safety, Cognitive Science &  (+49)15755932075Language Technologies.",
 };
 
 export const workExperience = [
@@ -236,25 +236,20 @@ export const skills = {
 
 export const projects = [
   {
-    title: "Lorem Ipsum Project",
-    github: "https://github.com/loremipsum/project",
+    title: "vl-shap-replication",
+    github: "https://github.com/awanah/vl-shap-replication",
     description: [
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-      "Ut enim ad minim veniam, quis nostrud exercitation ullamco.",
-      "Duis aute irure dolor in reprehenderit in voluptate velit esse.",
-      "Excepteur sint occaecat cupidatat non proident.",
+      "Explain VL generative models using KernelSHAP sentence-based visual explanations, exploiting the model's visual semantic priors.",
+      "You can try VL-SHAP with the Gradio Demo 🎮 here: https://github.com/michelecafagna26/vl-shap-demo.",
     ],
   },
   {
-    title: "Dolor Sit Amet App",
-    github: "https://github.com/loremipsum/dolorapp",
+    title: "Evaluation Metrics for RAG in the Scientific Domain",
+    github: "https://github.com/awanah/rag_eval_metrics",
     description: [
-      "Morbi in sem quis dui placerat ornare.",
-      "Pellentesque odio nisi, euismod in, pharetra a, ultricies in, diam.",
-      "Praesent dapibus, neque id cursus faucibus.",
-      "Fusce feugiat malesuada odio.",
-      "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.",
+      "Contains scripts used for loading and processing the QA datasets utilized in the thesis.",
+      "Includes scripts used for the analysis and execution of various experiments conducted in the study.",
+      "Provides a partial set of scripts that offer insights into the implementation and computation of the evaluation metrics",
     ],
   },
 ];
